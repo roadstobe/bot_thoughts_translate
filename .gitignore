@@ -6,5 +6,10 @@ dist/
 wheels/
 *.egg-info
 
+.idea
+
 # Virtual environments
 .venv
+
+# Env
+.env
