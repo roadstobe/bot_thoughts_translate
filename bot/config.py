@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     )
 
     bot_token: str
+    anthropic_api_key: str
 
 
 settings = Settings()
